@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-accent-foreground: var(--accent-foreground);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-popover: var(--popover);
+        --color-popover-foreground: var(--popover-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --color-chart-1: var(--chart-1);
+        --color-chart-2: var(--chart-2);
+        --color-chart-3: var(--chart-3);
+        --color-chart-4: var(--chart-4);
+        --color-chart-5: var(--chart-5);
+
+        --font-font-sans: var(--font-sans);
+        --font-font-heading: var(--font-heading);
+        --font-font-serif: var(--font-serif);
+        --font-font-mono: var(--font-mono);
+
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --radius-xl: calc(var(--radius) + 4px);
+      }
+
+      :root {
+          --background: #0A0F1C;
+        --foreground: #F1F5F9;
+        --primary: #00D8FF;
+        --primary-foreground: #0A0F1C;
+        --secondary: #1E293B;
+        --secondary-foreground: #F8FAFC;
+        --muted: #1E293B;
+        --muted-foreground: #94A3B8;
+        --accent: #162E40;
+        --accent-foreground: #00D8FF;
+        --destructive: #EF4444;
+        --card: #111928;
+        --card-foreground: #F1F5F9;
+        --popover: #111928;
+        --popover-foreground: #F1F5F9;
+        --border: #1E293B;
+        --input: #0F172A;
+        --ring: #00D8FF;
+        --chart-1: #00D8FF;
+        --chart-2: #10B981;
+        --chart-3: #F59E0B;
+        --chart-4: #8B5CF6;
+        --chart-5: #EF4444;
+
+        --font-sans: "Inter";
+        --font-heading: "Inter";
+        --font-serif: "Playfair Display";
+        --font-mono: "JetBrains Mono";
+
+        --radius: 0.75rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="min-h-screen bg-background text-foreground pb-24 font-sans">
+      <header
+        class="pt-12 pb-6 px-6 sticky top-0 bg-background/90 backdrop-blur-md z-40 border-b border-white/5"
+      >
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-1">
+              Résumé Santé
+            </h2>
+            <h1 class="text-2xl font-heading font-semibold text-white tracking-tight">
+              Bonjour, Thomas
+            </h1>
+          </div>
+          <div class="relative">
+            <img
+              src="https://lh3.googleusercontent.com/a/ACg8ocLVLysjDjT6giJkKcJpOgc5wE4haSJeL2LTuqssS_SMkg9kvw=s96-c"
+              alt="Profile"
+              class="w-12 h-12 rounded-full border border-white/10 shadow-sm"
+            />
+            <div
+              class="absolute bottom-0 right-0 w-3 h-3 bg-chart-2 rounded-full border-2 border-background"
+            ></div>
+          </div>
+        </div>
+      </header>
+      <main class="px-6 space-y-8 mt-4">
+        <section>
+          <div
+            class="relative rounded-[1rem] bg-gradient-to-r from-card to-[#0A1628] border border-primary/20 shadow-[0_0_20px_rgba(0,216,255,0.05)] p-5 overflow-hidden"
+          >
+            <div
+              class="absolute -right-4 -top-4 w-32 h-32 bg-primary/10 rounded-full blur-2xl animate-pulse"
+            ></div>
+            <div class="relative z-10 flex items-start gap-4">
+              <div
+                class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center border border-primary/30 flex-shrink-0"
+              >
+                <iconify-icon
+                  icon="solar:magic-stick-3-bold"
+                  class="text-primary text-xl"
+                ></iconify-icon>
+              </div>
+              <div>
+                <h3 class="text-base font-medium text-white mb-1">Analyse IA Active</h3>
+                <p class="text-sm text-muted-foreground mb-3">
+                  Vos constantes sont stables. Souhaitez-vous évaluer une légère fatigue signalée
+                  hier ?
+                </p>
+                <button
+                  class="w-full py-2.5 px-4 bg-primary/10 hover:bg-primary/20 text-primary rounded-full text-sm font-medium transition-colors border border-primary/20 flex items-center justify-center gap-2"
+                >
+                  <iconify-icon icon="solar:chat-round-line-bold" class="text-lg"></iconify-icon
+                  >Démarrer le diagnostic
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-lg font-heading font-medium text-white">Constantes Vitales</h3>
+            <button class="text-sm text-primary font-medium flex items-center gap-1">
+              Détails<iconify-icon icon="solar:alt-arrow-right-linear"></iconify-icon>
+            </button>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-card rounded-[0.75rem] p-4 border border-white/5 shadow-sm">
+              <div class="flex items-center gap-2 mb-3 text-muted-foreground">
+                <iconify-icon icon="solar:heart-pulse-bold" class="text-chart-5"></iconify-icon
+                ><span class="text-xs font-medium uppercase tracking-wider">Rythme Card.</span>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-semibold tracking-tighter text-white">72</span
+                ><span class="text-sm text-muted-foreground">bpm</span>
+              </div>
+              <div class="mt-2 text-xs text-chart-2 font-medium flex items-center gap-1">
+                <iconify-icon icon="solar:check-circle-bold"></iconify-icon> Normal
+              </div>
+            </div>
+            <div class="bg-card rounded-[0.75rem] p-4 border border-white/5 shadow-sm">
+              <div class="flex items-center gap-2 mb-3 text-muted-foreground">
+                <iconify-icon icon="solar:droplet-bold" class="text-primary"></iconify-icon
+                ><span class="text-xs font-medium uppercase tracking-wider">Tension</span>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-semibold tracking-tighter text-white"
+                  >118<span class="text-xl text-muted-foreground font-light">/78</span></span
+                >
+              </div>
+              <div class="mt-2 text-xs text-chart-2 font-medium flex items-center gap-1">
+                <iconify-icon icon="solar:check-circle-bold"></iconify-icon> Optimal
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="flex overflow-x-auto -mx-6 px-6 pb-2 hide-scrollbar gap-3">
+            <button
+              class="flex-shrink-0 bg-secondary border border-white/5 text-white px-4 py-2.5 rounded-full text-sm font-medium flex items-center gap-2"
+            >
+              <iconify-icon icon="solar:add-circle-bold" class="text-primary text-lg"></iconify-icon
+              >Ajouter Constante</button
+            ><button
+              class="flex-shrink-0 bg-secondary border border-white/5 text-white px-4 py-2.5 rounded-full text-sm font-medium flex items-center gap-2"
+            >
+              <iconify-icon
+                icon="solar:stethoscope-bold"
+                class="text-muted-foreground text-lg"
+              ></iconify-icon
+              >Symptôme</button
+            ><button
+              class="flex-shrink-0 bg-secondary border border-white/5 text-white px-4 py-2.5 rounded-full text-sm font-medium flex items-center gap-2"
+            >
+              <iconify-icon
+                icon="solar:map-point-bold"
+                class="text-muted-foreground text-lg"
+              ></iconify-icon
+              >Trouver Pro
+            </button>
+          </div>
+        </section>
+        <section>
+          <h3 class="text-lg font-heading font-medium text-white mb-4">À venir</h3>
+          <div class="space-y-3">
+            <div
+              class="bg-card rounded-[0.75rem] p-4 border border-white/5 flex items-center justify-between"
+            >
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center">
+                  <iconify-icon icon="solar:pill-bold" class="text-primary text-xl"></iconify-icon>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-white">Vitamine D3</h4>
+                  <p class="text-xs text-muted-foreground mt-0.5">1 comprimé • 08:00</p>
+                </div>
+              </div>
+              <button
+                class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary transition-colors"
+              >
+                <iconify-icon icon="solar:check-read-linear"></iconify-icon>
+              </button>
+            </div>
+            <div
+              class="bg-card rounded-[0.75rem] p-4 border border-white/5 flex items-center justify-between"
+            >
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center">
+                  <iconify-icon
+                    icon="solar:calendar-bold"
+                    class="text-chart-4 text-xl"
+                  ></iconify-icon>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-white">Dr. Dubois (Cardio)</h4>
+                  <p class="text-xs text-muted-foreground mt-0.5">Demain • 14:30</p>
+                </div>
+              </div>
+              <iconify-icon
+                icon="solar:alt-arrow-right-linear"
+                class="text-muted-foreground text-xl"
+              ></iconify-icon>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="bg-card rounded-[0.75rem] p-5 border border-white/5">
+            <div class="flex gap-4">
+              <div
+                class="w-12 h-12 rounded-[0.5rem] bg-secondary flex items-center justify-center flex-shrink-0"
+              >
+                <iconify-icon icon="solar:cup-bold" class="text-primary text-2xl"></iconify-icon>
+              </div>
+              <div>
+                <h4 class="text-sm font-medium text-white mb-1">Conseil du jour</h4>
+                <p class="text-xs text-muted-foreground leading-relaxed">
+                  Votre fréquence cardiaque de repos est excellente. N'oubliez pas de maintenir
+                  votre hydratation (1.5L/jour) pour préserver cette stabilité.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <nav
+        class="fixed bottom-0 left-0 right-0 bg-background/80 backdrop-blur-xl border-t border-white/5 pb-safe z-50"
+      >
+        <div class="flex items-center justify-around h-20 px-4">
+          <button class="flex flex-col items-center justify-center w-16 gap-1 group">
+            <div class="relative">
+              <iconify-icon icon="solar:home-2-bold" class="text-primary text-2xl"></iconify-icon>
+              <div
+                class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-1 bg-primary rounded-full shadow-[0_0_8px_rgba(0,216,255,0.8)]"
+              ></div>
+            </div>
+            <span class="text-[10px] font-medium text-primary mt-1">Accueil</span></button
+          ><button
+            class="flex flex-col items-center justify-center w-16 gap-1 group text-muted-foreground hover:text-white transition-colors"
+          >
+            <iconify-icon icon="solar:graph-up-linear" class="text-2xl"></iconify-icon
+            ><span class="text-[10px] font-medium mt-1">Suivi</span></button
+          ><button
+            class="flex flex-col items-center justify-center w-16 gap-1 group text-muted-foreground hover:text-white transition-colors relative"
+          >
+            <div
+              class="absolute -top-1 -right-1 w-2 h-2 bg-primary rounded-full animate-pulse"
+            ></div>
+            <iconify-icon icon="solar:magic-stick-3-linear" class="text-2xl"></iconify-icon
+            ><span class="text-[10px] font-medium mt-1">IA</span></button
+          ><button
+            class="flex flex-col items-center justify-center w-16 gap-1 group text-muted-foreground hover:text-white transition-colors"
+          >
+            <iconify-icon icon="solar:user-circle-linear" class="text-2xl"></iconify-icon
+            ><span class="text-[10px] font-medium mt-1">Profil</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AssistanceIAProfessionnels</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-accent-foreground: var(--accent-foreground);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-popover: var(--popover);
+        --color-popover-foreground: var(--popover-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --color-chart-1: var(--chart-1);
+        --color-chart-2: var(--chart-2);
+        --color-chart-3: var(--chart-3);
+        --color-chart-4: var(--chart-4);
+        --color-chart-5: var(--chart-5);
+
+        --font-font-sans: var(--font-sans);
+        --font-font-heading: var(--font-heading);
+        --font-font-serif: var(--font-serif);
+        --font-font-mono: var(--font-mono);
+
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --radius-xl: calc(var(--radius) + 4px);
+      }
+
+      :root {
+          --background: #0A0F1C;
+        --foreground: #F1F5F9;
+        --primary: #00D8FF;
+        --primary-foreground: #0A0F1C;
+        --secondary: #1E293B;
+        --secondary-foreground: #F8FAFC;
+        --muted: #1E293B;
+        --muted-foreground: #94A3B8;
+        --accent: #162E40;
+        --accent-foreground: #00D8FF;
+        --destructive: #EF4444;
+        --card: #111928;
+        --card-foreground: #F1F5F9;
+        --popover: #111928;
+        --popover-foreground: #F1F5F9;
+        --border: #1E293B;
+        --input: #0F172A;
+        --ring: #00D8FF;
+        --chart-1: #00D8FF;
+        --chart-2: #10B981;
+        --chart-3: #F59E0B;
+        --chart-4: #8B5CF6;
+        --chart-5: #EF4444;
+
+        --font-sans: "Inter";
+        --font-heading: "Inter";
+        --font-serif: "Playfair Display";
+        --font-mono: "JetBrains Mono";
+
+        --radius: 0.75rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="min-h-screen bg-background text-foreground pb-32 font-sans">
+      <header
+        class="pt-12 pb-6 px-6 sticky top-0 bg-background/90 backdrop-blur-md z-40 border-b border-white/5"
+      >
+        <h1 class="text-2xl font-heading font-semibold text-white tracking-tight">Assistance IA</h1>
+        <div class="flex gap-4 mt-6 border-b border-white/5">
+          <button class="pb-3 text-sm font-semibold text-primary border-b-2 border-primary">
+            Assistant IA</button
+          ><button
+            class="pb-3 text-sm font-medium text-muted-foreground border-b-2 border-transparent hover:text-white transition-colors"
+          >
+            Professionnels
+          </button>
+        </div>
+      </header>
+      <main class="mt-6 px-6 space-y-8">
+        <section>
+          <div class="bg-card rounded-[1rem] border border-primary/20 p-6 overflow-hidden relative">
+            <div
+              class="absolute -top-12 -right-12 w-32 h-32 bg-primary/10 rounded-full blur-3xl animate-pulse"
+            ></div>
+            <div class="flex flex-col items-center text-center space-y-4 relative z-10">
+              <div
+                class="w-16 h-16 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center shadow-[0_0_30px_rgba(0,216,255,0.1)]"
+              >
+                <iconify-icon
+                  icon="solar:magic-stick-3-bold"
+                  class="text-primary text-3xl"
+                ></iconify-icon>
+              </div>
+              <div>
+                <h2 class="text-lg font-heading font-medium text-white">Analyse de Symptômes</h2>
+                <p class="text-sm text-muted-foreground px-4 mt-1">
+                  Décrivez ce que vous ressentez pour une orientation médicale personnalisée par IA.
+                </p>
+              </div>
+              <button
+                class="w-full bg-primary/10 hover:bg-primary/20 text-primary py-3 rounded-full border border-primary/30 font-medium transition-all"
+              >
+                Démarrer le Chat
+              </button>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-lg font-heading font-medium text-white">Médecins à proximité</h3>
+            <button class="text-sm text-primary font-medium">Voir carte</button>
+          </div>
+          <div
+            class="relative h-44 rounded-[0.75rem] overflow-hidden border border-white/5 mb-4 group cursor-pointer"
+          >
+            <img
+              src="https://ggrhecslgdflloszjkwl.supabase.co/storage/v1/object/public/user-assets/j1zFmDarTuM/components/vJvGmUolN06.png"
+              alt="Map"
+              class="w-full h-full object-cover grayscale opacity-60 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"
+            ></div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+              <div class="flex items-center gap-2 text-white">
+                <div class="w-3 h-3 bg-primary rounded-full animate-ping"></div>
+                <span class="text-xs font-semibold">4 Cliniques ouvertes</span>
+              </div>
+              <button
+                class="bg-white text-black px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider"
+              >
+                Trouver
+              </button>
+            </div>
+          </div>
+          <div class="space-y-3">
+            <div
+              class="bg-card/50 rounded-[0.75rem] p-4 border border-white/5 flex items-center justify-between group hover:bg-card transition-colors"
+            >
+              <div class="flex items-center gap-4">
+                <img
+                  src="https://randomuser.me/api/portraits/men/32.jpg"
+                  alt="Doctor"
+                  class="w-12 h-12 rounded-full border border-white/10"
+                />
+                <div>
+                  <h4 class="text-sm font-medium text-white">Dr. Sarah Lemoine</h4>
+                  <p class="text-xs text-muted-foreground mt-0.5">Cardiologue • 1.2 km</p>
+                  <div class="flex items-center gap-1 mt-1">
+                    <iconify-icon
+                      icon="solar:star-bold"
+                      class="text-chart-3 text-[10px]"
+                    ></iconify-icon
+                    ><span class="text-[10px] text-muted-foreground">4.9 (124 avis)</span>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="bg-secondary p-2.5 rounded-full text-white hover:bg-primary hover:text-primary-foreground transition-colors"
+              >
+                <iconify-icon icon="solar:calendar-add-bold" class="text-xl"></iconify-icon>
+              </button>
+            </div>
+            <div
+              class="bg-card/50 rounded-[0.75rem] p-4 border border-white/5 flex items-center justify-between group hover:bg-card transition-colors"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-full bg-secondary flex items-center justify-center border border-white/10"
+                >
+                  <iconify-icon
+                    icon="solar:medical-kit-bold"
+                    class="text-primary text-xl"
+                  ></iconify-icon>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-white">Pharmacie du Centre</h4>
+                  <p class="text-xs text-muted-foreground mt-0.5">Ouvert 24/7 • 800 m</p>
+                </div>
+              </div>
+              <button
+                class="bg-secondary p-2.5 rounded-full text-white hover:bg-primary hover:text-primary-foreground transition-colors"
+              >
+                <iconify-icon icon="solar:map-point-wave-bold" class="text-xl"></iconify-icon>
+              </button>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h3 class="text-lg font-heading font-medium text-white mb-4">Bibliothèque Santé</h3>
+          <div class="flex overflow-x-auto -mx-6 px-6 gap-4 hide-scrollbar">
+            <div class="flex-shrink-0 w-64 bg-card rounded-[0.75rem] border border-white/5 p-4">
+              <div
+                class="w-full h-32 bg-secondary rounded-[0.5rem] mb-3 flex items-center justify-center"
+              >
+                <iconify-icon
+                  icon="solar:clipboard-text-bold"
+                  class="text-muted-foreground/30 text-4xl"
+                ></iconify-icon>
+              </div>
+              <h4 class="text-sm font-semibold text-white mb-1">Guide de Nutrition</h4>
+              <p class="text-[10px] text-muted-foreground">5 min de lecture • Mis à jour hier</p>
+            </div>
+            <div class="flex-shrink-0 w-64 bg-card rounded-[0.75rem] border border-white/5 p-4">
+              <div
+                class="w-full h-32 bg-secondary rounded-[0.5rem] mb-3 flex items-center justify-center"
+              >
+                <iconify-icon
+                  icon="solar:heart-pulse-bold"
+                  class="text-muted-foreground/30 text-4xl"
+                ></iconify-icon>
+              </div>
+              <h4 class="text-sm font-semibold text-white mb-1">Prévenir le Cholestérol</h4>
+              <p class="text-[10px] text-muted-foreground">8 min de lecture • Par Dr. Lemoine</p>
+            </div>
+          </div>
+        </section>
+      </main>
+      <nav
+        class="fixed bottom-0 left-0 right-0 bg-background/80 backdrop-blur-xl border-t border-white/5 pb-safe z-50"
+      >
+        <div class="flex items-center justify-around h-20 px-4">
+          <button
+            class="flex flex-col items-center justify-center w-16 gap-1 group text-muted-foreground hover:text-white transition-colors"
+          >
+            <iconify-icon icon="solar:home-2-linear" class="text-2xl"></iconify-icon
+            ><span class="text-[10px] font-medium mt-1">Accueil</span></button
+          ><button
+            class="flex flex-col items-center justify-center w-16 gap-1 group text-muted-foreground hover:text-white transition-colors"
+          >
+            <iconify-icon icon="solar:graph-up-linear" class="text-2xl"></iconify-icon
+            ><span class="text-[10px] font-medium mt-1">Suivi</span></button
+          ><button class="flex flex-col items-center justify-center w-16 gap-1 group">
+            <div class="relative">
+              <iconify-icon
+                icon="solar:magic-stick-3-bold"
+                class="text-primary text-2xl"
+              ></iconify-icon>
+              <div
+                class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-1 bg-primary rounded-full shadow-[0_0_8px_rgba(0,216,255,0.8)]"
+              ></div>
+            </div>
+            <span class="text-[10px] font-medium text-primary mt-1">IA</span></button
+          ><button
+            class="flex flex-col items-center justify-center w-16 gap-1 group text-muted-foreground hover:text-white transition-colors"
+          >
+            <iconify-icon icon="solar:user-circle-linear" class="text-2xl"></iconify-icon
+            ><span class="text-[10px] font-medium mt-1">Profil</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </body>
+</html>
